@@ -129,7 +129,7 @@ In this run, the prediction-assisted DQN reduced mean queue and mean delay by ap
 
 **Controller benchmark comparison**
 
-![SUMO comparison of mean queue, estimated delay, and completed trips](assets/sumo_evaluation_comparison.webp)
+![Alt text](Images/sumo_evaluation_comparison.png)
 
 ## Run the project in Google Colab
 
