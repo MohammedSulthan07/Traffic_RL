@@ -1,0 +1,4 @@
+policy,mean_queue_vehicles,average_delay_seconds,departed_vehicles,completed_trips,phase_switches,emergency_priority_seconds,mean_kaggle_demand_multiplier
+dqn_prediction,6.3005555555555555,17.665109034267914,214.0,157.0,307.0,75.33333333333333,1.5
+fixed_time,11.25,31.542056074766354,214.0,151.0,239.33333333333334,107.66666666666667,1.5
+queue_adaptive_no_prediction,8.698888888888888,24.389408099688477,214.0,154.0,261.0,86.0,1.5
