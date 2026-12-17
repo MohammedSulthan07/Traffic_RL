@@ -97,35 +97,35 @@ In this run, the prediction-assisted DQN reduced mean queue and mean delay by ap
 
 **Monthly traffic trend**
 
-![Monthly average observed vehicles by junction](assets/kaggle_monthly_trend.webp)
+![Alt text](Images/kaggle_monthly_trend.png)
 
 **Average hourly traffic profile**
 
-![Average hourly traffic by junction](assets/kaggle_hourly_profile.webp)
+![Alt text](Images/kaggle_hourly_profile.png)
 
 **Vehicle-count distribution across monitored junctions**
 
-![Hourly vehicle count distribution by junction](assets/kaggle_vehicle_distribution.webp)
+![Alt text](Images/kaggle_vehicle_distribution.png)
 
 ### Hourly forecast validation
 
 **Actual vs. predicted counts on the chronological holdout**
 
-![Hourly holdout forecast by junction](assets/kaggle_holdout_forecast.webp)
+![Alt text](Images/kaggle_holdout_forecast.png)
 
 **Absolute forecast error distribution**
 
-![Absolute error histogram](assets/kaggle_error_distribution.webp)
+![Alt text](Images/kaggle_error_distribution.png)
 
 **Random Forest feature importance**
 
-![Feature importance for the hourly traffic forecaster](assets/kaggle_feature_importance.webp)
+![Alt text](Images/kaggle_feature_importance.png)
 
 ### SUMO learning and evaluation
 
 **DQN training curves**
 
-![SUMO DQN training reward and mean queue curves](assets/sumo_training_curves.webp)
+![Alt text](Images/sumo_training_curves.png)
 
 **Controller benchmark comparison**
 
